@@ -1,0 +1,60 @@
+{
+    "schema": 1,
+    "id": "lab-inf03",
+    "name": "Kwalifikacja zawodowa INF.03",
+    "description": "Tworzenie i administrowanie stronami internetowymi, aplikacjami internetowymi oraz bazami danych.",
+    "category": "informatyka",
+    "type": "student-lab",
+    "version": "1.0",
+
+    "packages": [
+        {
+            "id": "com.google.Chrome",
+            "source": "flatpak",
+            "install": "required"
+        },
+        {
+            "id": "com.visualstudio.code",
+            "source": "flatpak",
+            "install": "required"
+        },
+        {
+            "id": "tamp",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "gimp",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "inkscape",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "git",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "sqlitebrowser",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "io.dbeaver.DBeaverCommunity",
+            "source": "flatpak",
+            "install": "recommended"
+        },
+        {
+            "id": "mysql-workbench",
+            "source": "provider",
+            "provider": "deb",
+            "filename": "mysql-workbench*.deb",
+            "website": "https://dev.mysql.com/downloads/workbench/",
+            "install": "optional"
+        }
+    ]
+}

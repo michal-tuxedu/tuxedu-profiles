@@ -1,0 +1,19 @@
+{
+    "schema": 1,
+    "id": "appimage",
+    "name": "AppImage Provider",
+    "description": "Installation strategy for AppImage packages.",
+    "version": "1.0",
+
+    "supported_extensions": [
+        ".AppImage"
+    ],
+
+    "actions": {
+        "copy_to": "~/.local/bin",
+        "make_executable": true,
+        "create_desktop_entry": true,
+        "desktop_category": "Education",
+        "desktop_icon": "auto"
+    }
+}

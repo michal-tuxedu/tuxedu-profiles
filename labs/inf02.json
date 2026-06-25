@@ -1,0 +1,50 @@
+{
+    "schema": 1,
+    "id": "lab-inf02",
+    "name": "Kwalifikacja zawodowa INF.02",
+    "description": "Administracja i eksploatacja systemów komputerowych, urządzeń peryferyjnych i lokalnych sieci komputerowych.",
+    "category": "informatyka",
+    "type": "student-lab",
+    "version": "1.0",
+
+    "packages": [
+        {
+            "id": "org.wireshark.Wireshark",
+            "source": "flatpak",
+            "install": "required"
+        },
+        {
+            "id": "virtualbox",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "packettracer",
+            "source": "provider",
+            "provider": "deb",
+            "filename": "PacketTracer*.deb",
+            "website": "https://www.netacad.com/",
+            "install": "required"
+        },
+        {
+            "id": "remmina",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "putty",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "gparted",
+            "source": "apt",
+            "install": "required"
+        },
+        {
+            "id": "balena-etcher",
+            "source": "flatpak",
+            "install": "recommended"
+        }
+    ]
+}
